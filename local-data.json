@@ -1,0 +1,101 @@
+{
+  "users": [
+    {
+      "_id": "u_1782228161092",
+      "username": "marc",
+      "password": "$2b$10$oriWgEQvaZFI1dl0HdsCP.QKlR8VN7yYr8FUUpcBKsKMxlYIaPSEO",
+      "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=null",
+      "bio": "Infinity Chat user",
+      "createdAt": "2026-06-23T15:22:41.095Z"
+    },
+    {
+      "_id": "u_1782231004789",
+      "username": "christian",
+      "password": "$2b$10$Mfy2VOir2Xq9YjgDBUebvuxDIPJoYMZQJHtD0LhdNnmQO2DBzFqFG",
+      "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=null",
+      "bio": "Infinity Chat user",
+      "createdAt": "2026-06-23T16:10:04.791Z"
+    },
+    {
+      "_id": "u_1782232031130",
+      "username": "marx",
+      "password": "$2b$10$WetORlBDTQVvxudRvw0/qOtDMiGO/1ssT2PhTP74x8FfAeVqYlfRC",
+      "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=null",
+      "bio": "Infinity Chat user",
+      "createdAt": "2026-06-23T16:27:11.133Z"
+    }
+  ],
+  "messages": [
+    {
+      "_id": "m_1782228174275",
+      "type": "chat",
+      "roomId": "lounge",
+      "roomTitle": "Lounge Chat",
+      "username": "marc",
+      "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=null",
+      "message": "hi",
+      "timestamp": "2026-06-23T15:22:54.275Z"
+    },
+    {
+      "_id": "m_1782228191418",
+      "type": "chat",
+      "roomId": "lounge",
+      "roomTitle": "Lounge Chat",
+      "username": "marc",
+      "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=null",
+      "message": "hiii",
+      "timestamp": "2026-06-23T15:23:11.418Z"
+    },
+    {
+      "_id": "m_1782228358582",
+      "type": "chat",
+      "roomId": "lounge",
+      "roomTitle": "Lounge Chat",
+      "username": "marc",
+      "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=null",
+      "message": "hiiiiii",
+      "timestamp": "2026-06-23T15:25:58.582Z"
+    },
+    {
+      "_id": "m_1782230691214",
+      "type": "chat",
+      "roomId": "lounge",
+      "roomTitle": "Lounge Chat",
+      "username": "marc",
+      "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=null",
+      "message": "qsax",
+      "timestamp": "2026-06-23T16:04:51.216Z"
+    },
+    {
+      "_id": "m_1782231457131",
+      "type": "chat",
+      "roomId": "lounge",
+      "roomTitle": "Lounge Chat",
+      "username": "christian",
+      "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=null",
+      "message": "hfequf",
+      "timestamp": "2026-06-23T16:17:37.131Z"
+    },
+    {
+      "_id": "m_1782232666582",
+      "type": "chat",
+      "roomId": "lounge",
+      "roomTitle": "Lounge Chat",
+      "username": "marx",
+      "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=null",
+      "message": "jqenfj",
+      "timestamp": "2026-06-23T16:37:46.584Z"
+    },
+    {
+      "_id": "m_1782232979666",
+      "type": "chat",
+      "roomId": "lounge",
+      "roomTitle": "Lounge Chat",
+      "username": "marx",
+      "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=null",
+      "message": "okwdsxm",
+      "timestamp": "2026-06-23T16:42:59.666Z"
+    }
+  ],
+  "groups": []
+}
